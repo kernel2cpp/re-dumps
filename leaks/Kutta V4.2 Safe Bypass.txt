@@ -1,0 +1,29 @@
+# use hook in bypass hight
+libanort.so 0x46C78 1F 20 03 D5
+libanort.so 0x13C650 1F 20 03 D5
+libanort.so 0x13CC3C 00 00 00 14
+libanort.so 0x1426F0 00 00 00 14
+
+libanogs.so 0x2191B0 C0 03 5F D6
+libanogs.so 0x22C1CC
+libanogs.so 0x22EF80
+libanogs.so 0x239B40
+libanogs.so 0x2FC444
+libanogs.so 0x3379F0 00 00 80 D2 C0 03 5F D6
+libanogs.so 0x340968
+libanogs.so 0x37211C
+libanogs.so 0x379EE0 00 00 80 D2 C0 03 5F D6
+libanogs.so 0x3853CC
+libanogs.so 0x3A847C 00 00 80 D2 C0 03 5F D6
+libanogs.so 0x3AE4DC
+libanogs.so 0x45D840
+libanogs.so 0x46DD94 00 00 80 D2 C0 03 5F D6
+libanogs.so 0x494D84
+libanogs.so 0x51DE00
+
+libUE4.so 0x6398AE8 00 00 80 D2 C0 03 5F D6
+libUE4.so 0x74F0B5C C0 03 5F D6
+libUE4.so 0x80DCDB8 41 08 80 D2 41 00 00 B9 40 08 80 D2 C0 03 5F D6
+libUE4.so 0x85DC3F8 C0 03 5F D6
+libUE4.so 0xACD86A4
+libUE4.so 0xB63CA28
